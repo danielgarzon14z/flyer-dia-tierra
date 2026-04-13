@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día de la Tierra - We are Equinix</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        equinixRed: '#E51424',
+                        equinixBlack: '#1A1A1A',
+                        earthGreen: '#2E7D32',
+                        lightGreen: '#E8F5E9'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .timeline-container {
+            position: relative;
+        }
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 24px;
+            height: 100%;
+            width: 2px;
+            background-color: #cbd5e1;
+        }
+        @media (min-width: 768px) {
+            .timeline-container::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+        /* Clase para la imagen de fondo con capa oscura para que el texto se lea bien */
+        .hero-background {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1593113514676-5913e6d1e4e6?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <main class="max-w-4xl mx-auto my-8 bg-white shadow-xl rounded-2xl overflow-hidden border border-gray-100">
+        
+        <!-- NUEVO ENCABEZADO CON IMAGEN DE FONDO -->
+        <header class="relative hero-background text-white p-10 md:p-20 overflow-hidden">
+            <div class="relative z-10 flex flex-col items-center text-center gap-6">
+                
+                <!-- Etiquetas de los Pilares -->
+                <div class="flex gap-2 justify-center mb-2">
+                    <span class="bg-earthGreen text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Sostenibilidad</span>
+                    <span class="bg-equinixRed text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Comunidad</span>
+                </div>
+
+                <!-- Título Principal Ajustado -->
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-2 leading-tight drop-shadow-lg">
+                    Manos a la Obra <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-200">Por La Tierra</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-gray-200 max-w-2xl font-light drop-shadow-md">
+                    Este 23 de Abril, We are Equinix se une al <strong>Banco de Alimentos de Bogotá</strong>. 
+                    Únete a nosotros para reducir el desperdicio y nutrir a quienes más lo necesitan.
+                </p>
+
+                <!-- Tarjeta de Alianza -->
+                <div class="mt-6 flex items-center bg-white/10 p-3 rounded-2xl backdrop-blur-md border border-white/30">
+                    <div class="px-4 text-xl font-bold tracking-tighter">EQUINIX</div>
+                    <div class="px-2"><i class="fa-solid fa-plus text-green-400"></i></div>
+                    <div class="px-4 flex items-center gap-2">
+                        <i class="fa-solid fa-bowl-rice text-xl"></i>
+                        <span class="text-sm font-semibold leading-tight text-left">BANCO DE<br>ALIMENTOS</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Sección de Detalles y Urgencia -->
+        <section class="p-8 bg-white border-b border-gray-100">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="flex flex-col items-center p-6 bg-gray-50 rounded-2xl border border-gray-100 transition hover:shadow-md">
+                    <div class="w-14 h-14 bg-red-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-regular fa-calendar-check text-2xl text-equinixRed"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-gray-800">Fecha y Hora</h3>
+                    <p class="text-gray-600">Jueves, 23 de Abril</p>
+                    <p class="text-sm text-gray-500 font-semibold mt-1">8:00 a.m. - 12:00 m.</p>
+                </div>
+                
+                <div class="flex flex-col items-center p-6 bg-gray-50 rounded-2xl border border-gray-100 transition hover:shadow-md">
+                    <div class="w-14 h-14 bg-red-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-location-dot text-2xl text-equinixRed"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-gray-800">Lugar de Encuentro</h3>
+                    <p class="text-gray-600">Banco de Alimentos</p>
+                    <p class="text-sm text-gray-500 mt-1">Calle 19 A No. 32 -50<br>Barrio Cundinamarca</p>
+                </div>
+                
+                <div class="flex flex-col items-center p-6 bg-gradient-to-br from-equinixRed to-red-700 text-white rounded-2xl shadow-md transform hover:scale-105 transition duration-300">
+                    <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-users text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-lg">Cupo Exclusivo</h3>
+                    <p class="text-2xl font-extrabold mt-1">15 - 20 personas</p>
+                    <p class="text-sm text-red-100 mt-2 font-medium bg-black/20 px-3 py-1 rounded-full">¡Reserva tu lugar!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Minuto a Minuto (Infografía) -->
+        <section class="p-8 md:p-16 bg-gray-50">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-equinixBlack">Nuestra Agenda</h2>
+                <p class="text-gray-500 mt-2">Así pondremos nuestras manos a la obra</p>
+            </div>
+            
+            <div class="timeline-container relative">
+                
+                <!-- Item 1 -->
+                <div class="mb-10 flex flex-col md:flex-row items-start md:items-center justify-between w-full relative z-10">
+                    <div class="md:w-5/12 text-left md:text-right pr-0 md:pr-8 pl-14 md:pl-0 mb-4 md:mb-0">
+                        <h4 class="text-xl font-bold text-earthGreen">8:00 a.m.</h4>
+                        <p class="text-gray-600 font-semibold">Punto de Encuentro</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-earthGreen flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-handshake text-earthGreen"></i>
+                    </div>
+                    <div class="md:w-5/12 pl-14 md:pl-8">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                            <p class="text-sm text-gray-700">Llegada a las instalaciones del Banco de Alimentos de Bogotá.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="mb-10 flex flex-col md:flex-row-reverse items-start md:items-center justify-between w-full relative z-10">
+                    <div class="md:w-5/12 text-left pl-14 md:pl-8 mb-4 md:mb-0">
+                        <h4 class="text-xl font-bold text-equinixRed">8:00 a.m. - 8:30 a.m.</h4>
+                        <p class="text-gray-600 font-semibold">Inspiración y Bienvenida</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-equinixRed flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-lightbulb text-equinixRed"></i>
+                    </div>
+                    <div class="md:w-5/12 pr-0 md:pr-8 pl-14 md:pl-0">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 md:text-right">
+                            <p class="text-sm text-gray-700">Sensibilización sobre cifras de hambre, desperdicio y la labor del Banco de Alimentos. <strong>Incluye refrigerio.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="mb-10 flex flex-col md:flex-row items-start md:items-center justify-between w-full relative z-10">
+                    <div class="md:w-5/12 text-left md:text-right pr-0 md:pr-8 pl-14 md:pl-0 mb-4 md:mb-0">
+                        <h4 class="text-xl font-bold text-earthGreen">8:35 a.m. - 9:45 a.m.</h4>
+                        <p class="text-gray-600 font-semibold">¡Manos a la Obra!</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-earthGreen flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-box-open text-earthGreen"></i>
+                    </div>
+                    <div class="md:w-5/12 pl-14 md:pl-8">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                            <p class="text-sm text-gray-700">Empaque de paquetes alimentarios, kits de aseo o escolares, según el recurso donado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="mb-10 flex flex-col md:flex-row-reverse items-start md:items-center justify-between w-full relative z-10">
+                    <div class="md:w-5/12 text-left pl-14 md:pl-8 mb-4 md:mb-0">
+                        <h4 class="text-xl font-bold text-equinixRed">9:50 a.m. - 11:30 a.m.</h4>
+                        <p class="text-gray-600 font-semibold">Impacto Directo</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-12 h-12 rounded-full bg-white border-4 border-equinixRed flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-heart text-equinixRed"></i>
+                    </div>
+                    <div class="md:w-5/12 pr-0 md:pr-8 pl-14 md:pl-0">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 md:text-right">
+                            <p class="text-sm text-gray-700">Actividad directa de apoyo en la Fundación.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="flex flex-col md:flex-row items-start md:items-center justify-between w-full relative z-10">
+                    <div class="md:w-5/12 text-left md:text-right pr-0 md:pr-8 pl-14 md:pl-0 mb-4 md:mb-0">
+                        <h4 class="text-xl font-bold text-gray-800">11:35 a.m. - 12:00 m.</h4>
+                        <p class="text-gray-600 font-semibold">Cierre</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-12 h-12 rounded-full bg-equinixBlack border-4 border-white flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-flag-checkered text-white"></i>
+                    </div>
+                    <div class="md:w-5/12 pl-14 md:pl-8">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                            <p class="text-sm text-gray-700">Agradecimientos, fotos finales con el equipo y cierre de la jornada.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Llamado a la Acción (CTA) -->
+        <section class="bg-white p-10 text-center border-t border-gray-200">
+            <h3 class="text-2xl font-bold mb-3 text-equinixBlack">¿Listo para hacer la diferencia?</h3>
+            <p class="text-gray-600 mb-8 max-w-xl mx-auto">Recuerda que los cupos son muy limitados. Asegura tu lugar lo antes posible y únete a este gran equipo de impacto.</p>
+            <button onclick="alert('Aquí puedes enlazar tu formulario de registro')" class="bg-equinixRed hover:bg-red-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transform transition hover:-translate-y-1 text-lg">
+                Registrarme Ahora
+            </button>
+        </section>
+
+    </main>
+
+    <footer class="text-center text-gray-400 text-xs pb-8 px-4">
+        <p>Iniciativa impulsada por los pilares de Sostenibilidad e Impacto a la Comunidad.</p>
+        <p class="font-bold mt-1 text-gray-500">We are Equinix - 2026</p>
+    </footer>
+
+</body>
+</html>
